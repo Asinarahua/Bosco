@@ -5,17 +5,22 @@
   "heroTexto": "Moda contemporánea inspirada en la Costa, los Andes y la Selva del Perú.",
   "portada": [
     {
-      "imagen": "/images/inicio/portada/0/imagen.webp",
+      "imagen": "/images/inicio/portada/0/imagen.jpeg",
+      "alt": "Essentials",
+      "enlace": "/tienda/hombre"
+    },
+    {
+      "imagen": "/images/inicio/portada/1/imagen.webp",
       "alt": "Modelos con polo BOSQO Essentials negro y croptop blanco frente a paisajes de Costa, Andes y Selva",
       "enlace": "/tienda"
     },
     {
-      "imagen": "/images/inicio/portada/1/imagen.png",
+      "imagen": "/images/inicio/portada/2/imagen.png",
       "alt": "Promo hombre essentials 3x120",
       "enlace": "/tienda/hombre"
     },
     {
-      "imagen": "/images/inicio/portada/2/imagen.png",
+      "imagen": "/images/inicio/portada/3/imagen.png",
       "alt": "Promo mujer origen 3x90",
       "enlace": "/tienda/mujer"
     }
