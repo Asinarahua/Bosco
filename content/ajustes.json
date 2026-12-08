@@ -18,6 +18,10 @@
       "imagen": "/images/inicio/portada/2/imagen.png",
       "alt": "Promo mujer origen 3x90",
       "enlace": "/tienda/mujer"
+    },
+    {
+      "imagen": "/images/inicio/portada/3/imagen.png",
+      "enlace": "/tienda/essentials"
     }
   ],
   "beneficios": [
